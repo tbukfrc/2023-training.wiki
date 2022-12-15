@@ -1,0 +1,1 @@
+If you get stuck at any point, look up any errors or problems online to try and find a solution (googling the issue normally resolves it). If you are still stuck, ask a mentor or team lead for help.
